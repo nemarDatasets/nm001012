@@ -1,0 +1,26 @@
+{
+  "Name": "Real-time Synthesis of Imagined Speech Processes from Minimally Invasive Recordings of Neural Activity",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Original Dataset Authors (see SourceDatasets)"
+  ],
+  "EthicsApprovals": [
+    "The experiment design was approved by the IRB of Maastricht University and Epilepsy Center Kempenhaeghe and was conducted in a clinical environment under the supervision of experienced healthcare staff. (pmc_html:PMC8460739 (doi:10.1038/s42003-021-02578-0))"
+  ],
+  "ReferencesAndLinks": [
+    "https://osf.io/cng9b/",
+    "https://doi.org/10.1038/s42003-021-02578-0",
+    "https://doi.org/10.1088/1741-2552/ae2ccd",
+    "https://doi.org/10.1101/2020.12.11.421149"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://osf.io/cng9b/",
+      "DOI": "doi:10.17605/osf.io/cng9b"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

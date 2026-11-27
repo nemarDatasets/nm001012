@@ -1,0 +1,15 @@
+{
+  "TaskName": "followthedot",
+  "SamplingFrequency": 1024.0,
+  "PowerLineFrequency": 50.0,
+  "SoftwareFilters": "n/a",
+  "iEEGReference": "n/a",
+  "RecordingDuration": 242.0,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 122,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 3,
+  "TriggerChannelCount": 2
+}
