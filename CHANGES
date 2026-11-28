@@ -1,2 +1,4 @@
 1.0.0 2026-11-27
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).
+  - 2026-11-28: README rewritten from the source record and paper (replaces the generic template).
+  - 2026-11-28: EthicsApprovals reduced to the verbatim statement; channel counts in the sidecars made consistent with channels.tsv (6 files).

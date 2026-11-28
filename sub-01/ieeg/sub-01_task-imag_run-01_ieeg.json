@@ -10,6 +10,7 @@
   "ECOGChannelCount": 0,
   "SEEGChannelCount": 122,
   "DBSChannelCount": 0,
-  "MiscChannelCount": 3,
-  "TriggerChannelCount": 2
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 2,
+  "ECGChannelCount": 1
 }
