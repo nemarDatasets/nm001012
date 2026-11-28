@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Real-time Synthesis of Imagined Speech Processes from Minimally Invasive Recordings of Neural Activity",
-  "description": "A BIDS-formatted intracranial EEG (iEEG) dataset supporting real-time synthesis of imagined speech from minimally invasive recordings of neural activity (stereotactic EEG, sEEG). Recordings were collected from patients in a clinical epilepsy setting at the Epilepsy Center Kempenhaeghe while participants produced speech, including imagined speech. The data support research on neural decoding, speech neuroprostheses and brain-computer interfaces. The data accompany the publication by Angrick et al. (Communications Biology, 2021) and were originally released on OSF (https://osf.io/cng9b/); they are redistributed here under CC-BY-4.0.",
-  "methods_description": "Recordings were obtained in a clinical environment at the Epilepsy Center Kempenhaeghe under the supervision of experienced healthcare staff. The experiment design was approved by the IRB of Maastricht University and Epilepsy Center Kempenhaeghe. Intracranial (sEEG) signals were recorded while participants produced speech, including imagined speech, and the data are stored in BIDS format as BrainVision files with JSON and TSV sidecars.",
+  "description": "Stereotactic EEG (sEEG) recordings from one epilepsy patient performing overt, whispered, and imagined speech tasks, plus a follow-the-dot task. The dataset supports research on real-time synthesis of imagined speech from minimally invasive neural recordings. It comprises six continuous recordings converted to BrainVision format without filtering, re-referencing, or resampling.",
+  "methods_description": "sEEG was recorded in a clinical environment at the Epilepsy Center Kempenhaeghe from one epilepsy patient during overt, whispered and imagined speech and a follow-the-dot task. Source recordings were written to BrainVision format without filtering, re-referencing or resampling; channel types (SEEG, TRIG, ECG) follow the source labels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,7 +14,10 @@
   },
   "keywords": [
     {
-      "term": "iEEG"
+      "term": "stereotactic EEG"
+    },
+    {
+      "term": "sEEG"
     },
     {
       "term": "imagined speech"
@@ -23,22 +26,18 @@
       "term": "speech synthesis"
     },
     {
+      "term": "speech decoding"
+    },
+    {
+      "term": "intracranial EEG"
+    },
+    {
       "term": "brain-computer interface"
     },
     {
-      "term": "stereotactic EEG"
-    },
-    {
-      "term": "sEEG"
-    },
-    {
-      "term": "epilepsy"
-    },
-    {
-      "term": "neural decoding"
-    },
-    {
-      "term": "speech neuroprosthesis"
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     }
   ],
   "related_identifiers": [
@@ -60,7 +59,7 @@
     {
       "identifier": "10.1101/2020.12.11.421149",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001012",
@@ -89,5 +88,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "b0a625719e14b85e77f51b9ce18f2ec301b29ed2e1b6aaf355a014e259f866ff"
+  "source_hash": "d69defa217fdc9f7f3ff571ca3a638b9e65bc2727fae3bb006236405ad418e28"
 }
