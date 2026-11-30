@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Real-time Synthesis of Imagined Speech Processes from Minimally Invasive Recordings of Neural Activity",
-  "description": "Stereotactic EEG (sEEG) recordings from one epilepsy patient performing overt, whispered, and imagined speech tasks, plus a follow-the-dot task. The dataset supports research on real-time synthesis of imagined speech from minimally invasive neural recordings. It comprises six continuous recordings converted to BrainVision format without filtering, re-referencing, or resampling.",
-  "methods_description": "sEEG was recorded in a clinical environment at the Epilepsy Center Kempenhaeghe from one epilepsy patient during overt, whispered and imagined speech and a follow-the-dot task. Source recordings were written to BrainVision format without filtering, re-referencing or resampling; channel types (SEEG, TRIG, ECG) follow the source labels.",
+  "description": "Stereotactic EEG (sEEG) recordings from one epilepsy patient performing overt, whispered, and imagined speech tasks, plus a follow-the-dot task. The dataset accompanies a study on real-time synthesis of imagined speech from minimally invasive recordings of neural activity. It contains six continuous recordings converted to BrainVision format without filtering, re-referencing, or resampling.",
+  "methods_description": "sEEG was recorded from one epilepsy patient in a clinical environment at Epilepsy Center Kempenhaeghe during overt, whispered, and imagined speech and a follow-the-dot task. Source recordings were written to BrainVision without filtering, re-referencing, or resampling. Channel types include SEEG, TRIG, and ECG.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,19 +17,13 @@
       "term": "stereotactic EEG"
     },
     {
-      "term": "sEEG"
+      "term": "intracranial EEG"
     },
     {
       "term": "imagined speech"
     },
     {
       "term": "speech synthesis"
-    },
-    {
-      "term": "speech decoding"
-    },
-    {
-      "term": "intracranial EEG"
     },
     {
       "term": "brain-computer interface"
@@ -59,7 +53,7 @@
     {
       "identifier": "10.1101/2020.12.11.421149",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001012",
@@ -83,10 +77,11 @@
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "d69defa217fdc9f7f3ff571ca3a638b9e65bc2727fae3bb006236405ad418e28"
+  "source_hash": "2c98b6f8933a1252d9206b100ea4ac6c3f5ab9be6fe5c0865bd2845e95f4637e"
 }
